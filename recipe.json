@@ -1,0 +1,51 @@
+{
+  "slug": "apk-build",
+  "variant": "default",
+  "target": "",
+  "source_image": "docker.io/library/alpine:3.25@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e",
+  "source_index_digest": "sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e",
+  "source_amd64_manifest": "sha256:4982316723c1242097cdb63f1362899011d8f95168da8a619a774453b7d9e1c1",
+  "source_revision": "147b9428e1d7883705f06daa898840309583b54e",
+  "source_url": "https://github.com/alpinelinux/docker-alpine",
+  "upstream_version": "3.0.12-r0",
+  "license": "apk-tools 3.0.12-r0 GPL-2.0-only, official Alpine package/component licensing applies.",
+  "release_status": "HOLD: exact BusyBox/apk-tools GPLv2 and musl MIT component source/notices; Alpine package redistribution and namespace checks remain required.",
+  "platforms_defined": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "platforms_tested": [
+    "linux/amd64"
+  ],
+  "test": "tests/smoke.sh",
+  "image_tag": "hhf-factory-batch3/apk-build:local-20261231",
+  "status": "LOCAL_SMOKE_PASS",
+  "source_arm64_manifest": "sha256:b5ac4df5e99669dffdfe70f57cf3002dc86c84de66424814811c8c035428ed4a",
+  "source_artifact_type": "official OCI index (base-derived, no full distribution source rebuild)",
+  "source_archive_sha256": null,
+  "dependencies": [],
+  "recipe_implementation_license": "HHF independently authored recipe; owner-selected publication license pending",
+  "publication_approved": false,
+  "release_gates": [
+    "Native ARM64 absent",
+    "Exact digest security scan+SBOM+attestation absent",
+    "Complete source redistribution obligations and required notices/copyright unverified",
+    "Public and private registry collision/permissions final check absent",
+    "Owner publication approval absent"
+  ],
+  "policy_sources": [
+    "https://busybox.net/license.html"
+  ],
+  "tested_image_id": "sha256:8a0ff5b48438e60d9465819647c8a9e456093990a11e28e0d0e5407af4a9efc4",
+  "tested_image_architecture": "amd64",
+  "tested_image_user": "1000:1000",
+  "tested_image_size_bytes": 3874816,
+  "native_build_exit": 0,
+  "native_smoke_exit": 0,
+  "evidence": "final-smoke.log",
+  "files_sha256": {
+    "Dockerfile": "5c5f14af290e0b9c87370b47af0288175dfb3632dbac82901b69a0e57ec5e887",
+    "docs/package-provenance.json": "472ce960b7d1ddb05a22bbefdb0643bba20a40f971d9e7f46cc495a4470898be",
+    "tests/smoke.sh": "9682a415a13ff9968ac9d503d466a134071beac3b21beaf00666844eb5b86d31"
+  }
+}
